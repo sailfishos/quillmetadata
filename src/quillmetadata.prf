@@ -1,1 +1,1 @@
-qtAddLibrary(quillmetadata)
+qtAddLibrary(quillmetadata-qt$${QT_MAJOR_VERSION})

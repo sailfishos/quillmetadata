@@ -48,7 +48,7 @@
 
 ut_regions::ut_regions()
 {
-    imagePath = "/opt/tests/libquillmetadata-qt5/images/";
+    imagePath = QUILLMETADATA_TEST_IMAGE_DIR;
 }
 
 void ut_regions::initTestCase()

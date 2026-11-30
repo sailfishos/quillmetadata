@@ -18,11 +18,13 @@ CONFIG += create_pc create_prl no_install_prl
 QMAKE_PKGCONFIG_LIBDIR = $$[QT_INSTALL_LIBS]
 
 #LIBS += -lquill -lquillimagefilter -lunittests-quill
-LIBS += -lquillmetadata-qt5
+LIBS += -lquillmetadata-qt$${QT_MAJOR_VERSION}
 QT += testlib
 
+DEFINES += QUILLMETADATA_TEST_IMAGE_DIR=\\\"/opt/tests/libquillmetadata-qt$${QT_MAJOR_VERSION}/images/\\\"
+
 # --- install
-target.path = /opt/tests/libquillmetadata-qt5/
+target.path = /opt/tests/libquillmetadata-qt$${QT_MAJOR_VERSION}/
 INSTALLS += target
 
 # --- clean
