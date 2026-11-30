@@ -3,7 +3,7 @@
 ##########
 
 TEMPLATE = lib
-TARGET = quillmetadata-qt5
+TARGET = quillmetadata-qt$${QT_MAJOR_VERSION}
 
 MOC_DIR = .moc
 
@@ -12,7 +12,7 @@ LIBS += -lexif -lexempi -ljpeg
 # Note that we HAVE TO also create prl config as QMake implementation
 # mixes both of them together.
 CONFIG += create_pc create_prl no_install_prl
-QMAKE_PKGCONFIG_REQUIRES = Qt5Gui
+QMAKE_PKGCONFIG_REQUIRES = Qt$${QT_MAJOR_VERSION}Gui
 QMAKE_PKGCONFIG_INCDIR = $$[QT_INSTALL_HEADERS]/$$TARGET
 QMAKE_PKGCONFIG_LIBDIR = $$[QT_INSTALL_LIBS]
 QMAKE_PKGCONFIG_VERSION = $$VERSION
@@ -57,7 +57,7 @@ INSTALL_HEADERS = QuillMetadata \
 headers.files = $$INSTALL_HEADERS
 headers.path = $$[QT_INSTALL_HEADERS]/$$TARGET
 target.path = $$[QT_INSTALL_LIBS]
-pkgconfig.files = quillmetadata-qt5.pc
+pkgconfig.files = quillmetadata-qt$${QT_MAJOR_VERSION}.pc
 pkgconfig.path = $$[QT_INSTALL_LIBS]/pkgconfig
 INSTALLS += target headers pkgconfig
 

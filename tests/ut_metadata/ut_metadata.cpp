@@ -48,7 +48,7 @@
 
 ut_metadata::ut_metadata()
 {
-    imagePath = "/opt/tests/libquillmetadata-qt5/images/";
+    imagePath = QUILLMETADATA_TEST_IMAGE_DIR;
 }
 
 void ut_metadata::initTestCase()
